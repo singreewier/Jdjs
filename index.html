@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SINGREE STORE - Game Top‑Up Center</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body{
+            background-color:#0f172a;
+            color:white;
+            padding:20px;
+        }
+        .container{
+            max-width:900px;
+            margin:0 auto;
+        }
+        header{
+            text-align:center;
+            margin-bottom:30px;
+        }
+        .logo{
+            font-size:32px;
+            font-weight:bold;
+            color:#38bdf8;
+        }
+        nav{
+            background:#1e293b;
+            padding:15px;
+            border-radius:12px;
+            margin-bottom:25px;
+        }
+        nav a{
+            color:#93c5fd;
+            text-decoration:none;
+            margin-right:12px;
+        }
+        nav a:hover{
+            color:white;
+        }
+        .card{
+            background:#1e293b;
+            padding:25px;
+            border-radius:16px;
+            margin-bottom:20px;
+        }
+        h2{
+            color:#38bdf8;
+            margin-bottom:15px;
+        }
+        ul{
+            padding-left:22px;
+            margin:12px 0;
+        }
+        textarea{
+            width:100%;
+            padding:14px;
+            border-radius:10px;
+            border:none;
+            margin:15px 0;
+            font-size:15px;
+        }
+        .btn{
+            padding:13px 26px;
+            border:none;
+            border-radius:10px;
+            font-weight:bold;
+            cursor:pointer;
+            font-size:16px;
+        }
+        .btn-blue{
+            background:#2563eb;
+            color:white;
+        }
+        .alert-success{
+            background:#065f46;
+            padding:15px;
+            border-radius:10px;
+            margin:15px 0;
+        }
+        .alert-error{
+            background:#991b1b;
+            padding:15px;
+            border-radius:10px;
+            margin:15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">SINGREE STORE</div>
+            <p>Fast, Safe & Automated Game Top‑Up Center</p>
+            <p>Level Up Your Game Instantly with 24/7 Automated Delivery</p>
+        </header>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Store</a>
+            <a href="#">Products</a>
+            <a href="#">Top Up</a>
+            <a href="#">Order History</a>
+            <a href="#">Contact Admin</a>
+            <a href="#">Admin Panel</a>
+        </nav>
+
+        <div class="card">
+            <h2>✅ จุดเด่นของร้าน</h2>
+            <ul>
+                <li>Instant Delivery: Receive your items or credits automatically within seconds.</li>
+                <li>100% Secure: Verified system with safe TrueMoney Wallet envelope payments.</li>
+                <li>24/7 Automated System: Top up anytime, anywhere without waiting for admin approval.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>📂 หมวดสินค้า</h2>
+            <ul>
+                <li>All Products</li>
+                <li>Popular Games</li>
+                <li>Game Top‑Up & Credits</li>
+                <li>Game IDs & Accounts</li>
+                <li>Special Promotions</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>💸 เติมเงินผ่านซอง TrueMoney Wallet Envelope (Angpao)</h2>
+            <p><strong>วิธีการเติมเงิน</strong></p>
+            <ol style="padding-left:22px;margin:12px 0;">
+                <li>Open your TrueMoney Wallet app and select ”Send Gift“.</li>
+                <li>Enter the exact top‑up amount and select ”Divide equally“ for 1 recipient.</li>
+                <li>Copy the generated envelope link (https://gift.truemoney.com/campaign/?v=...) and paste it in the box below.</li>
+                <li>Click ”Verify & Top Up“ to receive your credits immediately.</li>
+            </ol>
+
+            <textarea placeholder="Paste your TrueMoney envelope link here..."></textarea>
+            <button class="btn btn-blue">Verify & Top Up</button>
+
+            <div class="alert-success">
+                ✅ Success: Top‑up successful! Your credits have been added to your account.
+            </div>
+            <div class="alert-error">
+                ❌ Error: Invalid or expired envelope link. Please check your link and try again.
+            </div>
+
+            <p style="margin-top:15px;"><strong>⚠️ คำเตือน :</strong> Please make sure the recipient count is set to 1 person only. Invalid or already redeemed links cannot be processed.</p>
+        </div>
+
+        <div class="card">
+            <h2>👤 บัญชีผู้ใช้</h2>
+            <p>Log In | Sign In | Register | Create Account | Log Out | My Profile</p>
+            <p style="margin-top:8px;">Credit Balance: 0.00 THB</p>
+        </div>
+    </div>
+</body>
+</html>
